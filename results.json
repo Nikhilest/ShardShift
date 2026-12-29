@@ -1,0 +1,48 @@
+[
+  {
+    "mode": "freeze-and-copy",
+    "snapshot_seq": 257,
+    "first_replay": 0,
+    "final_replay": 0,
+    "fence_seq": 257,
+    "writes_accepted_by_phase": {
+      "snapshot": 0,
+      "catchup": 0,
+      "fenced": 0
+    },
+    "rejected_then_retried": 37,
+    "acknowledged_mutations": 294,
+    "immutable_writes_checked": 33,
+    "lost_acknowledged_immutable_writes": 0,
+    "lost_reply_retry": "original sequence, no duplicate",
+    "stale_requests_rejected": 3,
+    "reference_model": "pass",
+    "handoff_ms_including_client_work": 107.105,
+    "phase_writes_per_second_including_retries": 189.5,
+    "phase_write_p95_ms": 91.612,
+    "trials": 5
+  },
+  {
+    "mode": "online",
+    "snapshot_seq": 257,
+    "first_replay": 18,
+    "final_replay": 18,
+    "fence_seq": 293,
+    "writes_accepted_by_phase": {
+      "snapshot": 18,
+      "catchup": 18,
+      "fenced": 0
+    },
+    "rejected_then_retried": 1,
+    "acknowledged_mutations": 294,
+    "immutable_writes_checked": 33,
+    "lost_acknowledged_immutable_writes": 0,
+    "lost_reply_retry": "original sequence, no duplicate",
+    "stale_requests_rejected": 3,
+    "reference_model": "pass",
+    "handoff_ms_including_client_work": 172.325,
+    "phase_writes_per_second_including_retries": 212.7,
+    "phase_write_p95_ms": 3.708,
+    "trials": 5
+  }
+]

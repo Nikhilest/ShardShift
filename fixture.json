@@ -1,0 +1,8 @@
+{
+  "initial_keys": 256,
+  "snapshot_writes": 16,
+  "catchup_writes": 16,
+  "other_shard_key": 10000,
+  "lost_reply_key": 7,
+  "deleted_keys": [3, 4]
+}
