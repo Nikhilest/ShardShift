@@ -1,4 +1,6 @@
-# ShardShift V1
+# Live Database Shard Migration Simulator
+
+*Repository identifier: ShardShift · Version 1*
 
 A local key-value service that transfers a shard while clients continue writing. A router and two storage nodes run in one Python process. Each node owns a separate SQLite database on disk. The demo runs both migration policies against the same synthetic workload and checks the results.
 
